@@ -1,0 +1,67 @@
+.panel.money {
+  font-variant-numeric: tabular-nums;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+.money .reserve {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin-top: 12px;
+  border-top: 1px solid var(--rule);
+  min-height: 46px;
+  text-align: left;
+  padding: 8px 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--sub);
+}
+.money .danger {
+  padding-bottom: 10px;
+}
+.reserve :is(.plan-gap, .plan-rest) {
+  margin-left: auto;
+  font-weight: 600;
+}
+.plan-rest {
+  color: var(--fg);
+}
+.plan-gap {
+  color: light-dark(#895104, #ffcf82);
+}
+.home-chevron {
+  flex: none;
+  color: var(--sub);
+}
+.plan-totals {
+  display: grid;
+  gap: 8px;
+}
+.plan-ledger .row-body {
+  width: 100%;
+  padding: 12px 0;
+  border-top: 1px solid var(--rule);
+}
+.week .item {
+  padding-block: 8px;
+}
+.week .days {
+  margin-block: 9px 14px;
+}
+.week .row-body b,
+.plan-ledger .row-body b {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.week .row-body small,
+.plan-ledger .row-body small {
+  font-size: 0.875rem;
+}
+@media (max-width: 390px) {
+  .money .reserve {
+    font-size: 0.875rem;
+    column-gap: 6px;
+  }
+}

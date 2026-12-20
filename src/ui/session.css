@@ -1,0 +1,15 @@
+.session-date {
+  display: block;
+  margin-top: 5px;
+}
+.session-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 48px;
+  gap: 8px;
+}
+.session-more {
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--rule);
+}
